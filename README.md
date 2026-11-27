@@ -8,6 +8,8 @@ It also supports structured tools for practice quizzes, exercise recommendations
 
 Built for the Sprints Advanced Agentic AI course (Task 3).
 
+Check out the [demo](https://drive.google.com/file/d/1Vi2zuUZ1vXGxX8UslZQfoby9v4T2CMnu/view?usp=sharing)
+
 ---
 
 ## Features
